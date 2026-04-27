@@ -2,7 +2,7 @@
 # 💫 About Me:
 I'm a passionate software developer with a love for creating innovative solutions and contributing to open-source projects. With a strong background in full-stack development, I enjoy working on both the frontend and backend to build seamless and efficient applications.
 I'm currently learning about ai/machine learning and how to integrate it into the web 
-https://docs.google.com/document/d/1dbT8mR3ru8KJl5itMBvYXxZHT3fr1yI6dct67vQB0Po/edit?usp=drivesdk
+
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/okechukwu.david.99) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ok_e_chukwu) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/okechukwu-david-6a8a82256) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/@chucks_dave) 
