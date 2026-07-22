@@ -1,7 +1,16 @@
 ### Hi there i'm okechukwu 👋, how may i be of help ?
 # 💫 About Me:
-I'm a passionate software developer with a love for creating innovative solutions and contributing to open-source projects. With a strong background in full-stack development, I enjoy working on both the frontend and backend to build seamless and efficient applications.
-I'm currently learning about ai/machine learning and how to integrate it into the web 
+Hi, I'm Okechukwu David! 👋
+
+I'm a full-stack engineer building responsive web platforms and cross-platform mobile applications. I work across multiple modern frameworks and cloud tools, with a strong emphasis on sleek UI, solid APIs, and scalable architecture.
+
+💻 Frontend & Mobile: React, React Native, Next.js, TypeScript, Tailwind CSS
+
+⚙️ Backend & APIs: Node.js, Express, Python (Django/FastAPI), PostgreSQL, REST APIs
+
+🛠️ DevOps & Tools: Docker, AWS, Git/GitHub, CI/CD
+
+🧠 Focus: Building end-to-end digital products & exploring AI/ML integration
 
 
 ## 🌐 Socials:
