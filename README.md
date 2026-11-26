@@ -1,38 +1,60 @@
-### Hi there i'm okechukwu 👋, how may i be of help ?
-# 💫 About Me:
-Hi, I'm Okechukwu David! 👋
+# Hi, I'm Okechukwu David Gerrard 👋
 
-I'm a full-stack engineer building responsive web platforms and cross-platform mobile applications. I work across multiple modern frameworks and cloud tools, with a strong emphasis on sleek UI, solid APIs, and scalable architecture.
+**Software Engineer | Full-stack, Frontend & Mobile Development**
 
-💻 Frontend & Mobile: React, React Native, Next.js, TypeScript, Tailwind CSS
+I build production web and mobile applications, from responsive interfaces and reliable APIs to payment workflows, automated tests and mobile releases. Based in Abuja, Nigeria, and open to remote, contract and full-time opportunities.
 
-⚙️ Backend & APIs: Node.js, Express, Python (Django/FastAPI), PostgreSQL, REST APIs
+[LinkedIn](https://www.linkedin.com/in/okechukwu-david-6a8a82256) · [Upwork](https://www.upwork.com/freelancers/~01ce2bee729d2d9cfe)
 
-🛠️ DevOps & Tools: Docker, AWS, Git/GitHub, CI/CD
+## Featured professional projects
 
-🧠 Focus: Building end-to-end digital products & exploring AI/ML integration
+| Product | My contributions | Explore |
+| --- | --- | --- |
+| **SabiTrack — MindGrid Technologies** | Web and mobile project management; project creation, milestones, budgets, AI-assisted drafting, escrow, disputes, chat, media, deep links and Expo releases. | [Website](https://www.sabitrack.com/) · [Web app](https://app.sabitrack.com/) · [iOS](https://apps.apple.com/us/app/sabitrack/id6748608794) · [Android](https://play.google.com/store/apps/details?id=com.anonymous.SabiTrack) |
+| **TaxDone — SparkStrand** | Web and mobile tax platform; historical tax filing workflows, tax-year document mapping, configuration validation and regression testing. | [Web app](https://app.taxdone.ch/en/) · [Website](https://taxdone.ch/) |
+| **Pointon Academy** | ICAN learning dashboard, timed examinations, autosave, scanned-answer previews, result reviews, performance analytics, Paystack checkout and query caching. | [Website](https://www.pointonacademy.com/) |
+| **BugFeed — SparkStrand** | Reusable React and Expo feedback SDK with screenshots, image uploads, voice notes, validation, shared upload helpers and automated testing. | Package developed for web and mobile integration |
+| **MyJDW** | Application development contribution. | |
+| **Nicely Polished** | Application development and Storybook component work. | |
+| **Dowell Research UX Living Lab** | Backend development, REST APIs and team-management workflows. | [Selected PR](https://github.com/LL07-Team-Dowell/100098-DowellJobPortal/pull/199) |
 
+## Selected public repositories
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/okechukwu.david.99) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ok_e_chukwu) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/okechukwu-david-6a8a82256) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/@chucks_dave) 
+- [University academic management portal](https://github.com/Chucks-Dave/assesment-portal) — Next.js, TypeScript, Prisma and PostgreSQL; student, lecturer and administrator workflows.
+- [PDF Annotator](https://github.com/Chucks-Dave/pdf-annotator) — Next.js document annotation project.
+- [O2 Payment Frontend](https://github.com/Chucks-Dave/o2-payment-frontend) — Next.js payment interface project.
+- [GWS Frontend](https://github.com/Chucks-Dave/gws-frontend) — Next.js web project.
+- [School Management System](https://github.com/Chucks-Dave/school-management-system) — school administration project.
+- [Advanced Blog](https://github.com/Chucks-Dave/advance-blog) — Python blog project with sharing, comments and tags.
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Chucks-Dave&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Chucks-Dave&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Chucks-Dave&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Engineering toolkit
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Chucks-Dave&theme=darkhub&no-frame=false&no-bg=false&margin-w=4)
+| Area | Technologies |
+| --- | --- |
+| Languages | TypeScript, JavaScript, Python, SQL, HTML, CSS |
+| Frontend | React, Next.js, Tailwind CSS, Storybook, Payload CMS |
+| Mobile | React Native, Expo, NativeWind, EAS Build, EAS Update |
+| Backend | Node.js, Express, Django, REST APIs, OpenAPI Generator |
+| Data | PostgreSQL, MongoDB, Redux Toolkit, TanStack Query |
+| Forms | React Hook Form, Zod |
+| Delivery | Git, GitHub, automated tests, code reviews, CI/CD, Docker |
+| Integrations | Paystack, Stripe, AI-assisted workflows, media uploads |
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+## Experience
 
-### 😂 Random Dev Meme
-<img src="https://rm.up.railway.app/" width="512px"/>
+- **Pointon Academy** — Frontend Developer (contract)
+- **SparkStrand** — Software Developer
+- **MindGrid Technologies** — Mobile Developer
+- **Rayzer Business Technologies** — Frontend Developer
+- **Koonage Information Technology** — Frontend Developer
+- **Dowell Research UX Living Lab** — Backend Developer
+- **I-Strat A** — Backend Developer
+- **Upwork** — Freelance Developer
 
----
-[![](https://visitcount.itsvg.in/api?id=Chucks-Dave&icon=0&color=0)](https://visitcount.itsvg.in)
+B.Ed. Statistics / Computer Education — Joseph Sarwuan Tarka University, Makurdi.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Let's connect
+
+I enjoy taking ownership of features, learning new technologies, and working with teams to deliver reliable, useful products.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/okechukwu-david-6a8a82256) · [View my repositories](https://github.com/Chucks-Dave?tab=repositories)
