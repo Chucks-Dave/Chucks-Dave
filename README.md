@@ -42,14 +42,14 @@ I build production web and mobile applications, from responsive interfaces and r
 
 ## Experience
 
-- **Pointon Academy** — Frontend Developer (contract)
-- **SparkStrand** — Software Developer
-- **MindGrid Technologies** — Mobile Developer
-- **Rayzer Business Technologies** — Frontend Developer
-- **Koonage Information Technology** — Frontend Developer
-- **Dowell Research UX Living Lab** — Backend Developer
-- **I-Strat A** — Backend Developer
-- **Upwork** — Freelance Developer
+- **Pointon Academy** — Frontend Developer (contract) | Nigeria
+- **SparkStrand** — Software Developer | Remote, UK
+- **MindGrid Technologies** — Mobile Developer | Nigeria
+- **Rayzer Business Technologies** — Frontend Developer | Nigeria
+- **Koonage Information Technology** — Frontend Developer | Nigeria
+- **Dowell Research UX Living Lab** — Backend Developer | Remote, UK
+- **I-Strat A** — Backend Developer | Nigeria
+- **Upwork** — Freelance Developer | Nigeria
 
 B.Ed. Statistics / Computer Education — Joseph Sarwuan Tarka University, Makurdi.
 
